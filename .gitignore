@@ -1,0 +1,25 @@
+# virtual environment
+venv/
+
+# data files (too large for git)
+data/
+
+# airflow internals
+airflow/logs/
+airflow/airflow.db
+airflow/standalone_admin_password.txt
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# secrets
+.env
+
+# logs
+logs/
+
+# jupyter checkpoints
+.ipynb_checkpoints/

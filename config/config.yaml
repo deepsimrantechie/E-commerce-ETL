@@ -1,0 +1,27 @@
+project:
+  name: ecommerce-pipeline
+  version: "1.0"
+
+paths:
+  raw_data: data/bronze
+  silver_data: data/silver
+  gold_data: data/gold
+
+database:
+  host: localhost
+  port: 5432
+  name: ecommerce_dw
+  user: postgres
+  password: postgres
+
+spark:
+  app_name: EcommercePipeline
+  master: local[*]
+  executor_memory: 2g
+
+data_generation:
+  n_users: 1000
+  n_products: 200
+  n_orders: 5000
+  n_events: 20000
+  seed: 42
